@@ -1,4 +1,4 @@
-# YO, I'm Satish K! 👋
+# HI, I'm Satish K! 👋
 
 > 🎓 Computer Science Engineering Student
 
